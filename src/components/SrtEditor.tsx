@@ -6,7 +6,7 @@ export default function SrtEditor() {
   const [srtInput, setSrtInput] = useState<string>('');
   const [txtInput, setTxtInput] = useState<string>('');
   const [resultSrt, setResultSrt] = useState<string>('');
-  const [bridgeGaps, setBridgeGaps] = useState<boolean>(true);
+  const [bridgeGaps, setBridgeGaps] = useState<boolean>(false);
   const [isProcessing, setIsProcessing] = useState(false);
 
   const handleFileUpload = (e: React.ChangeEvent<HTMLInputElement>, setter: React.Dispatch<React.SetStateAction<string>>) => {
